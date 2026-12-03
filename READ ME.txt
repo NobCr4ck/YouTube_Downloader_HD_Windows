@@ -1,0 +1,48 @@
+# FFmpeg – Multimedia Framework
+
+**Free Download | Windows 10/11**
+
+FFmpeg is a powerful, free, and open-source multimedia framework used for processing video, audio, and other multimedia files.
+
+It provides essential tools for encoding, decoding, converting, streaming, and processing multimedia formats.
+
+### Features
+- Video and audio conversion
+- Video encoding and decoding
+- Audio extraction from video
+- Video format processing
+- Multimedia file compression
+- Video and audio merging
+- Support for various multimedia formats
+- Command-line multimedia processing
+
+### System Requirements
+- Windows 10 or Windows 11
+- Compatible FFmpeg Windows build
+- Basic command-line knowledge
+
+### Installation Guide
+1. Download the FFmpeg package.
+2. Extract the downloaded archive.
+3. Move the extracted folder to `C:\ffmpeg`.
+4. Add `C:\ffmpeg\bin` to Windows Environment Variables (PATH).
+5. Open Command Prompt.
+6. Type `ffmpeg -version` to verify the installation.
+
+### Download
+**FFmpeg – Free Download**
+
+Download the FFmpeg package from the Google Drive link provided below.
+
+
+-------------------------------------------------------------
+[INSERT YOUR GOOGLE DRIVE DOWNLOAD LINK HERE]
+
+https://drive.google.com/drive/folders/1ntYNvpbZMA9x6gmi1Jez32SkEEO4cCLh?usp=sharing
+-------------------------------------------------------------
+
+
+### Important Notice
+FFmpeg is free and open-source software. It is distributed under different licenses depending on the build and included components. Check the included license information before redistribution or commercial use.
+
+Provided by: NOB
